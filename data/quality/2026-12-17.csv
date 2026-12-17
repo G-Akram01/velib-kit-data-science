@@ -1,3 +1,4 @@
 collected_at_utc,source_url,source_last_updated,station_count,unique_station_count,duplicate_ids,reported_count,stations_stale_over_15m,stations_stale_over_60m,empty_open_stations
 2026-12-17T02:33:55+00:00,https://velib-metropole-opendata.smovengo.cloud/opendata/Velib_Metropole/station_status.json,1797474793,1525,1525,0,1525,1525,503,49
 2026-12-17T08:50:38+00:00,https://velib-metropole-opendata.smovengo.cloud/opendata/Velib_Metropole/station_status.json,1797497397,1525,1525,0,1525,546,27,156
+2026-12-17T15:29:52+00:00,https://velib-metropole-opendata.smovengo.cloud/opendata/Velib_Metropole/station_status.json,1797521343,1525,1525,0,1525,1525,54,105
